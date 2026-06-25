@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(123, 124, 125);
+}
+
+header {
+    background-color: #0f172a;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    max-width: 1300px;
+    margin: auto;
+
+}
+
+
+.produto {
+
+    background-color: rgb(65, 97, 107);
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 50px;
+
+}
+
+.imagem img {
+
+    width: 800px;
+
+    height: 400px;
+
+    border-radius: 15px;
+
+}
+
+.informacoes {
+
+    width: 500px;
+
+}
+
+.informacoes h2 {
+
+    color: #060606;
+
+    margin-bottom: 20px;
+
+}
+
+.informacoes p {
+
+    margin-bottom: 20px;
+    color: rgb(228, 246, 231);
+
+}
+
+.informacoes h3 {
+
+    color: rgb(26, 222, 26);
+
+    margin: 20px 0;
+
+}
+
+.informacoes button {
+
+    width: 200px;
+
+    padding: 12px;
+
+    margin: 10px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #2563eb;
+
+    color: white;
+
+
+}
+
+.informacoes button a {
+
+
+    color: white;
+    text-decoration: #ffffff;
+
+
+}
+.informacoes h4{
+    padding: auto;
+    color: #d98423;
+}
+
